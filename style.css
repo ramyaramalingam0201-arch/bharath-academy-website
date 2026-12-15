@@ -1,0 +1,280 @@
+```css
+    /* GLOBAL STYLING */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f5f7fb;
+    color: #333;
+    line-height: 1.7;
+}
+
+/* NAVIGATION BAR */
+header {
+    background: #142850;
+    padding: 18px 7%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.15);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #ffd700;
+}
+
+/* HERO SECTION */
+.hero {
+    background: linear-gradient(135deg, #142850, #27496d);
+    color: white;
+    text-align: center;
+    padding: 120px 20px;
+}
+
+.hero h1 {
+    font-size: 46px;
+    margin-bottom: 18px;
+    font-weight: 700;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 30px;
+    color: #e0e8f5;
+}
+
+.btn {
+    display: inline-block;
+    background: #ffd700;
+    color: #142850;
+    padding: 14px 30px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+/* COMMON SECTION STYLING */
+section:not(.hero) {
+    padding: 75px 7%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 32px;
+    color: #142850;
+    margin-bottom: 25px;
+}
+
+/* ABOUT SECTION */
+#about {
+    background: white;
+}
+
+#about p {
+    max-width: 850px;
+    margin: auto;
+    font-size: 17px;
+    color: #555;
+}
+
+/* COURSES SECTION */
+#courses {
+    background: #eaf0f8;
+}
+
+.course-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.course-card {
+    background: white;
+    width: 250px;
+    padding: 35px 22px;
+    border-radius: 12px;
+    box-shadow: 0 5px 18px rgba(20, 40, 80, 0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+    border-bottom: 4px solid #ffd700;
+}
+
+.course-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(20, 40, 80, 0.15);
+}
+
+.course-card h3 {
+    color: #142850;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.course-card p {
+    color: #666;
+    font-size: 15px;
+}
+
+/* CONTACT SECTION */
+#contact {
+    background: #f5f7fb;
+}
+
+.contact-form {
+    max-width: 520px;
+    margin: 35px auto 0;
+    padding: 35px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(20, 40, 80, 0.1);
+    text-align: left;
+}
+
+.contact-form h3 {
+    text-align: center;
+    color: #142850;
+    margin-bottom: 25px;
+    font-size: 22px;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 17px;
+    border: 1px solid #d5dce8;
+    border-radius: 6px;
+    font-size: 15px;
+    outline: none;
+    transition: border 0.3s;
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+    border-color: #27496d;
+}
+
+.contact-form textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.contact-form button {
+    width: 100%;
+    padding: 14px;
+    background: #142850;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-form button:hover {
+    background: #27496d;
+    transform: translateY(-2px);
+}
+
+/* FOOTER */
+footer {
+    background: #142850;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+    font-size: 14px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+
+    header {
+        padding: 18px 5%;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 18px;
+    }
+
+    .hero {
+        padding: 85px 20px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero p {
+        font-size: 17px;
+    }
+
+    section:not(.hero) {
+        padding: 50px 5%;
+    }
+
+    section h2 {
+        font-size: 27px;
+    }
+
+    .course-card {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .contact-form {
+        padding: 25px 20px;
+    }
+}
+```
